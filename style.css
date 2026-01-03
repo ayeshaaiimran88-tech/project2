@@ -1,0 +1,371 @@
+
+.header{
+    width:100vw;
+    height: 75vh;
+    background-color: rgb(7, 5, 21);
+}
+.one img{
+    width: 90px;
+    height: 70px;
+    margin-top:50px ;
+    margin-left: 90px;
+}
+.one{
+    position: relative;
+}
+.one a{
+    margin-top: 45px;
+    margin-left: 10px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    position: absolute;
+    top: 20%
+}
+.end-one {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    margin-left: 1600px;
+    justify-content:space-around ;
+    text-decoration: none;
+    color: white;
+}
+.two h1, p{
+    width: 800px;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two p{
+    color: rgb(197, 197, 197);
+}
+.two a{
+   width: 800px;
+    font-size: large;
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two h1{
+    font-size:70px;
+    font-weight: 800;
+    font-style: ExtraBold;
+    color: white;
+}
+.two button{
+    width: 230px;
+    height:50px;
+    border-radius:5.95px;
+    background-color: white;
+    border: none;
+    margin-right: 600px;
+    outline: none;
+    font-weight: 600;
+    font-size: large;
+}
+.anker-img{
+    width: 40px;
+    height: 15px;
+}
+.two a{
+    text-decoration: none;
+    color: white;
+}
+.two{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    align-items:center ;
+}
+.three{
+    position: relative;
+}
+.three-bg{
+    background: url(https://cli.github.com/assets/images/light-glow.svg);
+    background-size: contain;
+    background-color: black;
+    width:100vw;
+    height: 100vh;
+}
+.box{
+    width: 1200px;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    position: absolute;
+    left: 400px;
+    top: 200px;
+}
+.box img{
+    width: 100px;
+    height: 90px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+.box2{
+    width: 5px;
+    height: 10px;
+    border: 2px solid white;
+    position: absolute;
+    right: 428px;
+    top: 209px;
+}
+.text{
+    color: white;
+    position: absolute;
+    left: 500px;
+    bottom: 330px;
+    
+}
+.para2{
+    color: white;
+    font-size: x-large;
+    font-family: sans-serif;
+    position: absolute;
+    left: 900px;
+    bottom: 850px;
+}
+.para3{
+    color: white;
+    font-size: x-large;
+    font-family: sans-serif;
+    position: absolute;
+    bottom: 800px;
+    left:800px ;
+}
+.box3{
+    width: 5px;
+    height: 10px;
+    border: 2px solid white;
+    position: absolute;
+    right: 415px;
+    top: 209px;
+}
+.box4 a{
+    font-size:xx-large;
+    font-weight: 900;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.box4 img{
+    width: 37px;
+    height: 25px;
+}
+.box4{
+    width: 800px;
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    left: 700px;
+    top: 800px;
+}
+.box5 h1{
+    height: 200px;
+    margin-left: 450px;
+    font-size: xxx-large;
+    font-weight: 900;
+    font-family: sans-serif;
+    color: black;
+    width:800px;
+}
+.box6 h2{
+    width: 250px;
+    height: 50px;
+    font-size: x-large;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+.box6 p{
+    width: 300px;
+    height: 30px;
+    color: rgb(136, 136, 136);
+    font-size: medium;
+}
+.box6 img{
+    width: 20px;
+    height: 15px;
+}
+.box7 img{
+    width: 20px;
+    height: 15px;
+}
+.box6 a{
+    font-family:sans-serif;
+    font-size: medium;
+    color: blue;
+}
+.box7 h2{
+    width: 300px;
+    height: 50px;
+    font-size: x-large;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+.box7 p{
+    width: 300px;
+    height: 30px;
+    color: rgb(136, 136, 136);
+    font-size: medium;
+    margin-bottom:24px ;
+}
+.box7 a{
+    font-family:sans-serif;
+    font-size: medium;
+    color: blue;
+}
+.box8{
+    width: 900px;
+    height: 250px;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+    margin-left: 450px
+}
+.box9 img{
+    width: 100vw;
+    height: 50vh;
+}
+.box10 a{
+   font-family:sans-serif;
+    font-size: medium;
+    color: blue;
+    margin-left: 50px;
+}
+.box10 img{
+    width: 20px;
+    height: 15px;
+
+}
+.box10 h2{
+    width: 700px;
+    height: 30px;
+    font-size: xx-large;
+    font-weight: 900;
+    font-family:sans-serif;
+    margin-left: 50px;
+}
+.box10 p{
+    width: 300px;
+    height: 30px;
+    color: rgb(136, 136, 136);
+    font-size: medium;
+    margin-left: 50px;
+}
+.box10 button{
+    width: 230px;
+    height: 57px;
+    border-radius: 6.5px;
+    background-color: rgb(29, 29, 29);
+    color: aliceblue;
+    font-size: larger;
+    font-weight: 500;
+    font-family:sans-serif;
+    margin-left: 50px;
+
+}
+.box9{
+    display: flex;
+    position: relative;
+}
+.box10 {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    background-color: white;
+    left: 600px;
+    top: 100px;
+    border: 4px solid rgb(255, 255, 255);
+    width: 800px;
+    height: 230px;
+    gap:10px
+}
+.box13 h2{
+font-size: medium;
+font-weight: 200;
+font-family: sans-serif;
+}
+.box13 a{
+    color: gray;
+    text-decoration: none;
+    font-size: medium;
+}
+.box13 a:hover{
+    text-decoration: underline;
+}
+.box13{
+    display: flex;
+    flex-direction: column;
+   gap: 15px;
+}
+.box12{
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    font-size: xx-large;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+.box11{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.box14{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin-right: 300px;
+}
+.footer{
+    position: relative;
+    width: 100vw;
+    height: 6vh;
+    margin-top: 100px;
+    margin-bottom: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgb(230, 230, 230);
+}
+.part-2 img{
+    width: 39px;
+    height: 40px;
+}
+.part-1 p{
+   width: 300px;
+   height:6px ;
+   font-size:  22.9px;
+   font-weight: 100;
+   color: gray;
+   margin-left: 50px;
+}
+.part-1 a{
+    color: gray;
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    font-size: larger;
+    text-decoration: none;
+}
+.part-3{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    bottom: 10px;
+    left: 320px;
+    gap: 40px;
+}
+.part-3:hover{
+    text-decoration: underline;
+}
+.part-2{
+    display: flex;
+    gap: 30px;
+    margin-right: 70px;
+    justify-content: space-around;
+    margin-top: 20px;
+}
